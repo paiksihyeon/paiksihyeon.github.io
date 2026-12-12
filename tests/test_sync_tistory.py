@@ -36,6 +36,17 @@ class TistorySyncTests(unittest.TestCase):
         self.assertEqual(result[0]["title"], "Technical Notes: Keep this prefix")
         self.assertEqual(result[0]["description"], "First & useful text")
 
+    def test_first_paragraph_is_kept_in_full_without_translation(self):
+        paragraph = ("PatchCore reviews patch features, memory bank construction, and nearest-neighbor scoring for unsupervised industrial anomaly detection. " + "Further source wording. " * 12).strip()
+        rss = f'''<?xml version="1.0"?><rss version="2.0"><channel><item><guid>full</guid>
+<link>https://example.com/full</link><title>PatchCore</title><category>Paper Review</category>
+<description><![CDATA[<p>{paragraph}</p><p>This later paragraph must not be included.</p>]]></description>
+<pubDate>Thu, 06 Mar 2025 10:00:00 +0000</pubDate></item></channel></rss>'''.encode()
+        result = sync(rss, [])
+        self.assertEqual(result[0]["description"], paragraph)
+        self.assertGreater(len(result[0]["description"]), 200)
+        self.assertNotIn("later paragraph", result[0]["description"])
+
     def test_sync_reports_additions_and_invalid_feed_raises(self):
         rss = b'''<?xml version="1.0"?><rss version="2.0"><channel><item><guid>x</guid>
 <link>https://example.com/x</link><title>One</title><category>Research Notes</category>

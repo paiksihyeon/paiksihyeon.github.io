@@ -2,7 +2,7 @@
   {
     "id": "https://sihyeon912.tistory.com/2",
     "title": "PatchCore (CVPR 2022)",
-    "description": "This post reviews PatchCore (CVPR 2022), focusing on patch-level feature extraction, memory bank construction, coreset subsampling, and nearest-neighbor anomaly scoring for unsupervised industrial ano…",
+    "description": "This post reviews PatchCore (CVPR 2022), focusing on patch-level feature extraction, memory bank construction, coreset subsampling, and nearest-neighbor anomaly scoring for unsupervised industrial anomaly detection.",
     "category": "Paper Review",
     "published_at": "2026-12-13T01:13:10+09:00",
     "url": "https://sihyeon912.tistory.com/2"

@@ -20,7 +20,6 @@ ROOT = Path(__file__).resolve().parents[1]
 BLOG_FILE = ROOT / "_data" / "blog.yml"
 POSTS_FILE = ROOT / "_data" / "posts.json"
 CATEGORIES = ("Paper Review", "Research Notes", "Technical Notes")
-MAX_DESCRIPTION_LENGTH = 200
 
 
 class VisibleText(HTMLParser):
@@ -84,12 +83,6 @@ def first_text_paragraph(value: str) -> str:
     parser.feed(value or "")
     parser.close()
     return parser.paragraphs[0] if parser.paragraphs else normalize_space(" ".join(parser.fallback))
-
-
-def truncate_description(value: str) -> str:
-    if len(value) <= MAX_DESCRIPTION_LENGTH:
-        return value
-    return value[:MAX_DESCRIPTION_LENGTH].rstrip() + "…"
 
 
 def read_blog_config() -> tuple[str, str]:
@@ -160,7 +153,7 @@ def normalize(entry: dict) -> dict | None:
     summary_source = entry.get("summary") or entry.get("description") or ""
     if not summary_source and entry.get("content"):
         summary_source = entry["content"][0].get("value", "")
-    description = truncate_description(first_text_paragraph(str(summary_source)))
+    description = first_text_paragraph(str(summary_source))
     identity = str(entry.get("id") or url).strip()
     return {
         "id": identity,
