@@ -19,7 +19,7 @@ import feedparser
 ROOT = Path(__file__).resolve().parents[1]
 BLOG_FILE = ROOT / "_data" / "blog.yml"
 POSTS_FILE = ROOT / "_data" / "posts.json"
-CATEGORIES = ("Paper Review", "Research Notes", "Technical Notes")
+CATEGORIES = ("Paper Review", "Research Notes", "AI Trends")
 
 
 class VisibleText(HTMLParser):

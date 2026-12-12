@@ -1,6 +1,6 @@
 ---
 title: "AI Research Notes & Paper Reviews – Si-Hyeon Paik"
-description: "AI research notes, paper reviews, and technical articles on machine learning, deep learning, computer vision, and visual anomaly detection by Si-Hyeon Paik."
+description: "AI paper reviews, research notes, and the latest AI research trends in machine learning, deep learning, computer vision, and anomaly detection by Si-Hyeon Paik."
 permalink: /posts/
 ---
 <header class="posts-heading">
@@ -8,7 +8,7 @@ permalink: /posts/
   <a class="blog-link" href="{{ site.data.blog.site_url }}" target="_blank" rel="noopener noreferrer">Tistory {% include icon.html name='external' %}</a>
 </header>
 {% if site.data.posts.size > 0 %}
-<div class="filter-list" role="group" aria-label="Filter posts by category"><button type="button" data-post-filter="All" aria-pressed="true">All</button><button type="button" data-post-filter="Paper Review" aria-pressed="false">Paper Review</button><button type="button" data-post-filter="Research Notes" aria-pressed="false">Research Notes</button><button type="button" data-post-filter="Technical Notes" aria-pressed="false">Technical Notes</button></div>
+<div class="filter-list" role="group" aria-label="Filter posts by category"><button type="button" data-post-filter="All" aria-pressed="true">All</button><button type="button" data-post-filter="Paper Review" aria-pressed="false">Paper Review</button><button type="button" data-post-filter="Research Notes" aria-pressed="false">Research Notes</button><button type="button" data-post-filter="AI Trends" aria-pressed="false">AI Trends</button></div>
 {% assign sorted_posts = site.data.posts | sort: 'published_at' | reverse %}
 {% assign current_year = '' %}
 {% for post in sorted_posts %}

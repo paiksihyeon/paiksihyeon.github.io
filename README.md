@@ -69,7 +69,7 @@ python scripts/sync_tistory.py
 
 GitHub Actions의 **Sync Tistory posts**를 수동 실행하거나, 주소 설정 후 30분 간격의 예약 실행을 기다립니다. 작업은 RSS의 신규/수정 게시글을 `_data/posts.json`에 저장하고 변경이 있을 때만 커밋합니다. GitHub Actions에서 `GITHUB_TOKEN`으로 만든 커밋은 일반 `push` 워크플로를 자동으로 다시 실행하지 않으므로, 동기화 워크플로의 별도 배포 작업이 최신 게시글을 바로 배포합니다. RSS에서 사라진 게시글은 삭제하지 않습니다. 삭제 또는 비공개가 확실한 경우 JSON에서 직접 제거하세요. 네트워크 오류가 나면 기존 JSON은 유지됩니다.
 
-게시글 카테고리는 RSS 태그와 제목에서 `Paper Review`, `Research Notes`를 찾고 나머지는 `Technical Notes`로 분류합니다. 필요하면 `scripts/sync_tistory.py`의 `category_for`를 수정합니다.
+게시글 카테고리는 티스토리 RSS의 상위 카테고리 태그가 `Paper Review`, `Research Notes`, `AI Trends`와 일치할 때만 분류하며, 알 수 없는 카테고리는 비워 둡니다. 제목에 해당 카테고리의 정확한 접두어가 있으면 제거합니다. 분류 규칙은 `scripts/sync_tistory.py`의 `map_category`와 `clean_title`에서 관리합니다.
 
 ## GitHub Pages 배포
 

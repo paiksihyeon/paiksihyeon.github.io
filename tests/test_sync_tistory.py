@@ -6,12 +6,12 @@ from scripts.sync_tistory import sync, sync_with_stats
 class TistorySyncTests(unittest.TestCase):
     def test_add_update_and_keep_missing_history(self):
         existing = [
-            {"id": "old", "url": "https://example.com/old", "title": "Old", "description": "", "category": "Technical Notes", "published_at": "2025-01-01T00:00:00+00:00"},
-            {"id": "updated", "url": "https://example.com/updated", "title": "Original", "description": "", "category": "Technical Notes", "published_at": "2025-02-01T00:00:00+00:00"},
+            {"id": "old", "url": "https://example.com/old", "title": "Old", "description": "", "category": "AI Trends", "published_at": "2025-01-01T00:00:00+00:00"},
+            {"id": "updated", "url": "https://example.com/updated", "title": "Original", "description": "", "category": "AI Trends", "published_at": "2025-02-01T00:00:00+00:00"},
         ]
         rss = b'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Example</title>
-<item><guid>updated</guid><link>https://example.com/updated</link><title>Revised</title><category>Technical Notes</category><description><![CDATA[<p>New <b>description</b></p><script>ignored text</script><p>Second paragraph</p>]]></description><pubDate>Wed, 05 Mar 2025 10:00:00 +0000</pubDate></item>
+<item><guid>updated</guid><link>https://example.com/updated</link><title>Revised</title><category>AI Trends</category><description><![CDATA[<p>New <b>description</b></p><script>ignored text</script><p>Second paragraph</p>]]></description><pubDate>Wed, 05 Mar 2025 10:00:00 +0000</pubDate></item>
 <item><guid>new</guid><link>https://example.com/new</link><title>[Paper Review] Example</title><category>Paper Review/Computer Vision</category><description>Short note</description><pubDate>Thu, 06 Mar 2025 10:00:00 +0000</pubDate></item>
 </channel></rss>'''
         result = sync(rss, existing)
@@ -21,19 +21,31 @@ class TistorySyncTests(unittest.TestCase):
         self.assertEqual(result[1]["title"], "Revised")
         self.assertEqual(result[1]["description"], "New description")
         self.assertEqual(result[0]["title"], "Example")
-        self.assertTrue(any(post["id"] == "old" for post in result))
+        self.assertTrue(any(post["id"] == "old" and post["category"] == "AI Trends" for post in result))
+        self.assertEqual(result[1]["category"], "AI Trends")
         self.assertEqual(sync(rss, result), result)
+
+    def test_ai_trends_category_and_title_prefix(self):
+        rss = b'''<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><item><guid>trend</guid><link>https://example.com/trend</link>
+<title>[AI Trends] New model launch</title><category>AI Trends/Model Launches</category>
+<description><![CDATA[<p>Coverage of a new AI model.</p>]]></description>
+<pubDate>Thu, 06 Mar 2025 10:00:00 +0000</pubDate></item></channel></rss>'''
+        result = sync(rss, [])
+        self.assertEqual(result[0]["category"], "AI Trends")
+        self.assertEqual(result[0]["title"], "New model launch")
+        self.assertEqual(result[0]["description"], "Coverage of a new AI model.")
 
     def test_unknown_category_is_not_guessed_and_description_uses_first_paragraph(self):
         rss = b'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><item><guid>x</guid><link>https://example.com/x</link>
-<title>Technical Notes: Keep this prefix</title>
+<title>Unmapped Category: Keep this prefix</title>
 <category>Unmapped Child</category>
 <description><![CDATA[<style>.x{display:none}</style><div class="advert">Ad copy</div><p>First &amp; useful text</p><p>Later text</p>]]></description>
 <pubDate>Thu, 06 Mar 2025 10:00:00 +0000</pubDate></item></channel></rss>'''
         result = sync(rss, [])
         self.assertEqual(result[0]["category"], "")
-        self.assertEqual(result[0]["title"], "Technical Notes: Keep this prefix")
+        self.assertEqual(result[0]["title"], "Unmapped Category: Keep this prefix")
         self.assertEqual(result[0]["description"], "First & useful text")
 
     def test_first_paragraph_is_kept_in_full_without_translation(self):
