@@ -1,6 +1,11 @@
 ---
-title: Vision-based Book Misplacement Detection
+title: "Vision-based Book Misplacement Detection – Si-Hyeon Paik"
+display_title: "Vision-based Book Misplacement Detection"
 category: Development Projects
+last_modified_at: 2026-12-13T03:36:00+09:00
+description: "A computer vision system for detecting misplaced library books with YOLOv11n label detection, OCR call-number recognition, shelf-order analysis, and real-time video processing."
+seo:
+  type: WebPage
 ---
 <h2 id="project-overview">Overview</h2>
 

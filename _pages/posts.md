@@ -1,5 +1,6 @@
 ---
-title: Posts
+title: "AI Research Notes & Paper Reviews – Si-Hyeon Paik"
+description: "AI research notes, paper reviews, and technical articles on machine learning, deep learning, computer vision, and visual anomaly detection by Si-Hyeon Paik."
 permalink: /posts/
 ---
 <header class="posts-heading">

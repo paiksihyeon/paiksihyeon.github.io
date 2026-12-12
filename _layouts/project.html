@@ -3,7 +3,7 @@ layout: default
 ---
 <article class="project-detail">
   <a class="project-back" href="{{ '/projects/' | relative_url }}"><span aria-hidden="true">←</span> Back to Projects</a>
-  <header class="page-heading project-detail-heading"><h1>{{ page.title }}</h1>{% if page.subtitle %}<p class="lead">{{ page.subtitle }}</p>{% endif %}</header>
+  <header class="page-heading project-detail-heading"><h1>{{ page.display_title | default: page.title }}</h1>{% if page.subtitle %}<p class="lead">{{ page.subtitle }}</p>{% endif %}</header>
   <div class="project-layout">
     <aside class="project-sidebar" aria-label="Project contents"><p class="sidebar-kicker">On this page</p><nav id="project-toc-desktop" class="cv-toc" aria-label="Project sections"><a href="#project-information">Project Information</a><a href="#project-overview">Overview</a><a href="#project-my-contributions">My Contributions</a><a href="#project-methodology">Methodology</a><a href="#project-results">Results</a></nav></aside>
     <div class="project-main">

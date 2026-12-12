@@ -1,6 +1,11 @@
 ---
-title: Multimodal Embedding and Agentic AI for Corporate Disclosure Analysis
+title: "Multimodal Embedding and Agentic AI for Corporate Disclosure Analysis – Si-Hyeon Paik"
+display_title: "Multimodal Embedding and Agentic AI for Corporate Disclosure Analysis"
 category: Funded Research Projects
+last_modified_at: 2026-12-13T03:36:00+09:00
+description: "Research on multimodal embeddings and agentic AI for corporate disclosures, including structured financial documents, event extraction, and evidence-based summaries."
+seo:
+  type: WebPage
 ---
 <h2 id="project-overview">Overview</h2>
 

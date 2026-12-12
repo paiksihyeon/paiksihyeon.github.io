@@ -1,0 +1,42 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": {{ site.url | append: "/#profile" | jsonify }},
+  "url": {{ site.url | append: "/" | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ site.url | append: "/#person" | jsonify }},
+    "name": {{ site.data.profile.name | jsonify }},
+    "url": {{ site.url | append: "/" | jsonify }},
+    "jobTitle": "M.S. Student in Artificial Intelligence",
+    "image": {{ "/assets/img/profile.jpg" | absolute_url | jsonify }},
+    "affiliation": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": {{ site.data.profile.affiliation | jsonify }},
+        "department": { "@type": "Organization", "name": {{ site.data.profile.department | jsonify }} }
+      },
+      {
+        "@type": "Organization",
+        "name": {{ site.data.profile.laboratory | jsonify }},
+        "url": {{ site.data.profile.laboratory_url | jsonify }}
+      }
+    ],
+    "knowsAbout": [
+      "Artificial Intelligence", "Machine Learning", "Deep Learning", "Computer Vision",
+      "Anomaly Detection", "Unsupervised Visual Anomaly Detection", "Feature Representation",
+      "Pixel-Level Anomaly Localization", "Industrial Visual Anomaly Detection"
+    ],
+    "sameAs": [
+      {{ site.data.social.github | jsonify }},
+      {{ site.data.social.linkedin | jsonify }}
+    ],
+    "subjectOf": {
+      "@type": "Blog",
+      "name": "Si-Hyeon Paik Research Blog",
+      "url": {{ site.data.blog.site_url | jsonify }}
+    }
+  }
+}
+</script>

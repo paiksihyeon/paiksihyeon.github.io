@@ -1,5 +1,6 @@
 ---
-title: Projects
+title: "Research Projects – Si-Hyeon Paik"
+description: "Research and development projects by Si-Hyeon Paik in Physical AI, Multimodal AI, Agentic AI, Financial NLP, and Computer Vision."
 permalink: /projects/
 ---
 <header class="page-heading projects-heading"><h1>Projects</h1></header>

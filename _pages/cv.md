@@ -1,5 +1,6 @@
 ---
-title: CV
+title: "CV – Si-Hyeon Paik"
+description: "Academic curriculum vitae of Si-Hyeon Paik, including education, research interests, publications, projects, awards, and technical skills."
 permalink: /cv/
 ---
 <div class="cv-layout">

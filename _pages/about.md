@@ -1,5 +1,6 @@
 ---
-title: About
+title: "Si-Hyeon Paik – AI & Computer Vision Research"
+description: "M.S. student at Chung-Ang University researching Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, and Unsupervised Visual Anomaly Detection."
 permalink: /
 ---
 {% assign profile_photo = site.static_files | where: 'path', '/assets/img/profile.jpg' | first %}
@@ -20,6 +21,7 @@ permalink: /
     {% for paragraph in site.data.profile.introduction %}
       {% assign intro_text = paragraph | escape
         | replace: 'Artificial Intelligence (AI)', '<strong>Artificial Intelligence (AI)</strong>'
+        | replace: 'Machine Learning (ML)', '<strong>Machine Learning (ML)</strong>'
         | replace: 'Computer Vision (CV)', '<strong>Computer Vision (CV)</strong>'
         | replace: 'Deep Learning (DL)', '<strong>Deep Learning (DL)</strong>'
         | replace: 'Anomaly Detection (AD)', '<strong>Anomaly Detection (AD)</strong>'
@@ -29,6 +31,7 @@ permalink: /
     {% endfor %}
   </div>
 </section>
+{% include profile-jsonld.html %}
 
 {% assign selected_publications = site.data.publications | where: 'selected', true %}
 {% if selected_publications.size > 0 %}

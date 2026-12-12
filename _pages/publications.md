@@ -1,5 +1,6 @@
 ---
-title: Publications
+title: "Publications – Si-Hyeon Paik"
+description: "Research publications and submitted manuscripts by Si-Hyeon Paik on unsupervised visual anomaly detection, printed circuit boards, and semiconductor defect detection."
 permalink: /publications/
 ---
 <header class="page-heading publications-heading"><h1>Publications</h1></header>

@@ -1,6 +1,11 @@
 ---
-title: K-Robot Physical AI Demonstration and Sharing Center
+title: "K-Robot Physical AI Demonstration and Sharing Center – Si-Hyeon Paik"
+display_title: "K-Robot Physical AI Demonstration and Sharing Center"
 category: Funded Research Projects
+last_modified_at: 2026-12-13T03:36:00+09:00
+description: "Planning research for a regional Physical AI demonstration center, including implementation strategies, feasibility documentation, annual plans, and budget alignment."
+seo:
+  type: WebPage
 ---
 <h2 id="project-overview">Overview</h2>
 
