@@ -73,7 +73,7 @@
     }
     let scheduled = false;
     function updateScrollSpy() {
-      const threshold = (document.querySelector('.site-header')?.offsetHeight || 70) + 48;
+      const threshold = (document.querySelector('.site-header')?.offsetHeight || 70) + 80;
       let active = sections[0];
       sections.forEach(section => {
         if (section.getBoundingClientRect().top <= threshold) active = section;
