@@ -1,0 +1,37 @@
+title: Si-Hyeon Paik
+description: AI researcher studying computer vision and visual anomaly detection.
+url: "https://paiksihyeon.github.io"
+baseurl: ""
+lang: en
+timezone: Asia/Seoul
+email: paiksh000912@gmail.com
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+include:
+  - _pages
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - tests
+  - vendor
+  - .github

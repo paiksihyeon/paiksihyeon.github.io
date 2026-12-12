@@ -1,0 +1,34 @@
+- date: "2025.11.19"
+  award: Silver Award
+  competition: 2nd Hanshin AI·SW Festival – Capstone Design Competition
+  organization: Hanshin University
+- date: "2025.10.31"
+  award: Encouragement Award
+  competition: SUMTECH HACKATHON
+  organization: Ministry of Science and ICT (MSIT)
+  awarded_work: Policy Imbalance Diagnosis Platform
+  description: A project focused on diagnosing policy imbalances.
+- date: "2025.09.11"
+  award: Encouragement Award
+  competition: Hanium Dream-Up ICT Mentoring Competition
+  organization: Federation of Korean Information Industries (FKII)
+  awarded_work: AI-Based Smart Library Management System (AILib)
+  description: An AI-based system for smart library management.
+- date: "2025.07.05"
+  award: Bronze Award
+  competition: Summer Academic Conference Paper Competition
+  organization: Korean Society of Digital Contents
+  awarded_work: Proposal of a Smartphone-Based Automated Library Shelf Organization System
+  description: Proposed a smartphone-based system to automate library shelf organization.
+- date: "2024.11.19"
+  award: Grand Prize
+  competition: 1st Hanshin AI·SW Festival – General Competition
+  organization: Hanshin University
+  awarded_work: LSTM-Based Agricultural Yield Prediction Model
+  description: Studied LSTM-based agricultural yield prediction amid advances in agricultural technology.
+- date: "2023.11.14"
+  award: Gold Award
+  competition: 29th Software Competition
+  organization: Hanshin University
+  awarded_work: HanChatbot (AI Chatbot for Hanshin University)
+  description: An AI chatbot project for the Hanshin University community.

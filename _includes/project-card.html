@@ -1,0 +1,7 @@
+<a class="project-card" href="{{ include.project.url | relative_url }}">
+  <div class="project-card-top"><span class="period-tag">{{ include.project.period }}</span></div>
+  <h3>{{ include.project.title }}</h3>
+  {% if include.project.funding_agency %}<p class="project-card-agency">{{ include.project.funding_agency }}</p>{% elsif include.project.program %}<p class="project-card-agency">{{ include.project.program }}</p>{% endif %}
+  <p class="project-card-summary">{{ include.project.summary }}</p>
+  <span class="project-card-arrow" aria-hidden="true">{% include icon.html name='arrow-right' %}</span>
+</a>

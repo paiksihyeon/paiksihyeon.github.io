@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Si-Hyeon Paik</title>
+  {% seo title=false %}
+  <link rel="icon" href="data:,">
+  <style>:root{background:#12151B;color:#F1F3F5}</style>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include header.html %}
+  <main id="main" class="container{% if page.url == '/cv/' %} cv-wide{% endif %}{% if page.collection == 'projects' %} project-wide{% endif %}">{{ content }}</main>
+  {% include footer.html %}
+  <script src="{{ '/assets/js/site.js' | relative_url }}?v=project-toc-20261212" defer></script>
+</body>
+</html>

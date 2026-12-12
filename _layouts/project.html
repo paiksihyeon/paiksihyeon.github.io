@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<article class="project-detail">
+  <a class="project-back" href="{{ '/projects/' | relative_url }}"><span aria-hidden="true">←</span> Back to Projects</a>
+  <header class="page-heading project-detail-heading"><h1>{{ page.title }}</h1>{% if page.subtitle %}<p class="lead">{{ page.subtitle }}</p>{% endif %}</header>
+  <div class="project-layout">
+    <aside class="project-sidebar" aria-label="Project contents"><p class="sidebar-kicker">On this page</p><nav id="project-toc-desktop" class="cv-toc" aria-label="Project sections"><a href="#project-information">Project Information</a><a href="#project-overview">Overview</a><a href="#project-my-contributions">My Contributions</a><a href="#project-methodology">Methodology</a><a href="#project-results">Results</a></nav></aside>
+    <div class="project-main">
+      <details class="project-mobile-toc"><summary>On this page {% include icon.html name='chevron-down' %}</summary><nav id="project-toc-mobile" class="cv-toc" aria-label="Project sections"><a href="#project-information">Project Information</a><a href="#project-overview">Overview</a><a href="#project-my-contributions">My Contributions</a><a href="#project-methodology">Methodology</a><a href="#project-results">Results</a></nav></details>
+      {% assign project = site.data.projects | where: 'url', page.url | first %}
+      {% if project %}
+      <section id="project-information" class="detail-meta project-toc-section" data-project-section aria-label="Project Information">
+        <h2>Project Information</h2>
+        {% if project.official_title and project.official_title != empty %}<div><span>Official Title</span><strong>{{ project.official_title }}</strong></div>{% endif %}
+        {% if project.period and project.period != empty %}<div><span>Period</span><strong>{{ project.period }}</strong></div>{% endif %}
+        {% if project.funding_agency and project.funding_agency != empty %}<div><span>Funding Agency</span><strong>{{ project.funding_agency }}</strong></div>{% endif %}
+        {% if project.program and project.program != empty %}<div><span>Program</span><strong>{{ project.program }}</strong></div>{% endif %}
+        {% if project.industry_partner and project.industry_partner != empty %}<div><span>Industry Partner</span><strong>{{ project.industry_partner }}</strong></div>{% endif %}
+      </section>
+      {% endif %}
+      {% assign project_content = content | strip %}{% if project_content != empty %}<div class="prose project-prose">{{ content }}</div>{% endif %}
+    </div>
+  </div>
+</article>

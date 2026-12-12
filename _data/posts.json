@@ -1,0 +1,18 @@
+[
+  {
+    "id": "https://sihyeon912.tistory.com/2",
+    "title": "PatchCore (CVPR 2022)",
+    "description": "This post reviews PatchCore (CVPR 2022), focusing on patch-level feature extraction, memory bank construction, coreset subsampling, and nearest-neighbor anomaly scoring for unsupervised industrial ano…",
+    "category": "Paper Review",
+    "published_at": "2026-12-13T01:13:10+09:00",
+    "url": "https://sihyeon912.tistory.com/2"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/1",
+    "title": "Welcome to My Research Blog",
+    "description": "This blog shares my research notes, paper reviews, and technical insights on Artificial Intelligence, Computer Vision, Deep Learning, and Anomaly Detection.",
+    "category": "Research Notes",
+    "published_at": "2026-12-13T00:57:01+09:00",
+    "url": "https://sihyeon912.tistory.com/1"
+  }
+]

@@ -1,0 +1,5 @@
+<a class="about-project-card" href="{{ include.project.url | relative_url }}">
+  <span class="about-project-meta"><span class="period-tag">{{ include.project.period }}</span><span class="project-card-category">{{ include.project.category | replace: ' Projects', ' Project' }}</span></span>
+  <span class="about-project-content"><span class="about-project-title">{{ include.project.title }}</span>{% if include.project.funding_agency %}<span class="about-project-agency">{{ include.project.funding_agency }}</span>{% endif %}{% if include.project.program %}<span class="about-project-program">{{ include.project.program }}</span>{% endif %}{% if include.project.industry_partner %}<span class="about-project-program">{{ include.project.industry_partner }}</span>{% endif %}<span class="about-project-summary">{{ include.project.summary }}</span></span>
+  <span class="about-project-arrow" aria-hidden="true">{% include icon.html name='arrow-right' %}</span>
+</a>

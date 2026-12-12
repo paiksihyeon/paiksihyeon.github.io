@@ -1,0 +1,27 @@
+- title: K-Robot Physical AI Demonstration and Sharing Center
+  official_title: Planning Research for the K-Robot Physical AI Demonstration and Sharing Center Construction Project
+  period: 2026.07 – 2027.01
+  funding_agency: Korea Planning & Evaluation Institute of Industrial Technology (KEIT)
+  program: Industrial Technology Innovation Program
+  category: Funded Research Projects
+  url: /projects/k-robot-physical-ai/
+  selected: true
+  summary: Planning research for a Physical AI demonstration and sharing center.
+- title: Multimodal Embedding and Agentic AI for Corporate Disclosure Analysis
+  official_title: Development of Integrated Multimodal Embedding and Self-Correction Real-Time Agentic AI for High-Reliability Corporate Disclosure Analysis
+  period: 2026.04 – 2027.02
+  funding_agency: Ministry of Science and ICT (MSIT), Institute of Information & Communications Technology Planning & Evaluation (IITP)
+  program: Generative AI Talent Development Program
+  industry_partner: Synapsoft
+  category: Funded Research Projects
+  url: /projects/multimodal-agentic-ai/
+  selected: true
+  summary: Multimodal embedding and self-correcting agentic AI for corporate disclosures.
+- title: Vision-based Book Misplacement Detection
+  period: "2025.03 – 2025.12"
+  program: Hanium Dream-Up ICT Mentoring
+  category: Development Projects
+  url: /projects/book-misplacement-detection/
+  external_url: https://sihyeon-paik.notion.site/ICT-26cdfdb5387a80b8a9afd4923ff85d4b
+  selected: true
+  summary: A vision-based approach to finding misplaced books.

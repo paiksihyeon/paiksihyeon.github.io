@@ -1,0 +1,12 @@
+- category: Programming
+  items: [Python]
+- category: Deep Learning
+  items: [CNN, Transformer]
+- category: Computer Vision
+  items: [Anomaly Detection, Object Detection, YOLO, MediaPipe, MobileFaceNet, OCR]
+- category: NLP & Generative AI
+  items: [NLP, LLM, RAG, Entity Extraction, Relationship Extraction]
+- category: Data Processing
+  items: [Dataset Construction, Data Preprocessing, Roboflow]
+- category: System Development
+  items: [WebRTC, Camera2 API]

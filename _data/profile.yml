@@ -1,0 +1,11 @@
+name: Si-Hyeon Paik
+position: M.S. Student
+affiliation: Chung-Ang University
+department: Department of Artificial Intelligence
+laboratory: AutoML Lab
+laboratory_url: https://ml.cau.ac.kr/
+email: paiksh000912@gmail.com
+introduction:
+  - I am an M.S. student in Artificial Intelligence at Chung-Ang University, South Korea.
+  - My research interests lie in Artificial Intelligence (AI), Computer Vision (CV), and Deep Learning (DL), with a particular focus on Anomaly Detection (AD).
+  - My current research focuses on Unsupervised Visual Anomaly Detection, particularly feature representation and pixel-level anomaly localization.

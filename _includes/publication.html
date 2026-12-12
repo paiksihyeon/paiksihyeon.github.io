@@ -1,0 +1,18 @@
+<article class="publication-item{% if include.show_thumbnail %} publication-item-media{% endif %}">
+  {% if include.show_thumbnail %}
+    {% assign thumbnail_file = site.static_files | where: 'path', include.paper.thumbnail | first %}
+    {% if thumbnail_file %}<div class="publication-thumb publication-thumb-image"><img src="{{ include.paper.thumbnail | relative_url }}" alt="Thumbnail for {{ include.paper.title }}" loading="lazy"></div>{% else %}<div class="publication-thumb publication-thumb-placeholder" role="img" aria-label="Thumbnail unavailable">{% include icon.html name='image' %}</div>{% endif %}
+  {% else %}<div class="publication-marker" aria-hidden="true"></div>{% endif %}
+  <div class="publication-body">
+    <h3>{{ include.paper.title }}</h3>
+    {% if include.paper.authors.size > 0 %}<p class="authors">{% for author in include.paper.authors %}{% if author == 'Si-Hyeon Paik' %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+    <p class="pub-status">{{ include.paper.status }}</p>
+    {% if include.show_details %}
+      {% assign venue = include.paper.venue | default: '' %}{% assign year = include.paper.year | default: '' %}{% assign abstract = include.paper.abstract | default: '' %}{% assign paper_url = include.paper.paper_url | default: '' %}{% assign code_url = include.paper.code_url | default: '' %}{% assign bibtex = include.paper.bibtex | default: '' %}
+      {% if venue != empty or year != empty %}<p class="publication-venue">{% if venue != empty %}{{ venue }}{% endif %}{% if venue != empty and year != empty %} · {% endif %}{% if year != empty %}{{ year }}{% endif %}</p>{% endif %}
+      {% if abstract != empty %}<div class="publication-abstract"><h4>Abstract</h4><p>{{ abstract | escape }}</p></div>{% endif %}
+      {% if paper_url != empty or code_url != empty %}<div class="publication-links">{% if paper_url != empty %}<a href="{{ paper_url }}" target="_blank" rel="noopener noreferrer">Paper {% include icon.html name='external' %}</a>{% endif %}{% if code_url != empty %}<a href="{{ code_url }}" target="_blank" rel="noopener noreferrer">Code {% include icon.html name='external' %}</a>{% endif %}</div>{% endif %}
+      {% if bibtex != empty %}<details class="publication-bibtex"><summary>BibTeX</summary><pre><code>{{ bibtex | escape }}</code></pre></details>{% endif %}
+    {% endif %}
+  </div>
+</article>

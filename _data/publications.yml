@@ -1,0 +1,32 @@
+- title: Unsupervised Anomaly Detection in Printed Circuit Boards Using Relative Defect Score for Normality Variation
+  authors:
+    - Gyu-Il Kim
+    - Si-Hyeon Paik
+    - Mohd Asyraf Zulkifley
+    - Jaesung Lee
+  status: Submitted
+  selected: true
+  venue: ""
+  year: ""
+  abstract: ""
+  doi: ""
+  paper_url: ""
+  code_url: ""
+  thumbnail: /assets/img/publications/pcb-anomaly-detection/thumbnail.png
+  bibtex: ""
+- title: Low-Variance Channel Reweighting for Unsupervised Detection of Fine-Grained Semiconductor Defects
+  authors:
+    - Gyu-Il Kim
+    - Si-Hyeon Paik
+    - Mohd Asyraf Zulkifley
+    - Jaesung Lee
+  status: Submitted
+  selected: true
+  venue: ""
+  year: ""
+  abstract: ""
+  doi: ""
+  paper_url: ""
+  code_url: ""
+  thumbnail: /assets/img/publications/semiconductor-anomaly-detection/thumbnail.png
+  bibtex: ""
