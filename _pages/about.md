@@ -36,11 +36,12 @@ permalink: /
 {% endif %}
 
 {% assign selected_projects = site.data.projects | where: 'selected', true %}
+{% assign about_projects = selected_projects | slice: 0, 3 %}
 {% if selected_projects.size > 0 %}
-<section class="section about-section"><div class="section-heading"><h2>Projects</h2><a href="{{ '/projects/' | relative_url }}">View all {% include icon.html name='arrow-right' %}</a></div><div class="about-project-list">{% for project in selected_projects %}{% include about-project-card.html project=project %}{% endfor %}</div></section>
+<section class="section about-section"><div class="section-heading"><h2>Projects</h2><a href="{{ '/projects/' | relative_url }}">View all {% include icon.html name='arrow-right' %}</a></div><div class="about-project-list">{% for project in about_projects %}{% include about-project-card.html project=project %}{% endfor %}</div></section>
 {% endif %}
 
 {% if site.data.posts.size > 0 %}
-{% assign recent_posts = site.data.posts | sort: 'published_at' | reverse | slice: 0, 3 %}
+{% assign recent_posts = site.data.posts | sort: 'published_at' | reverse | slice: 0, 2 %}
 <section class="section about-section"><div class="section-heading"><h2>Recent Posts</h2><a href="{{ '/posts/' | relative_url }}">View all {% include icon.html name='arrow-right' %}</a></div><div class="about-post-list">{% for post in recent_posts %}<a class="about-post-card" href="{{ post.url | escape }}" target="_blank" rel="noopener noreferrer"><span class="about-post-main"><span class="post-meta">{% if post.category and post.category != empty %}<span class="post-category">{{ post.category }}</span>{% endif %}<time datetime="{{ post.published_at | escape }}">{{ post.published_at | date: '%B %-d, %Y' }}</time></span><span class="about-post-title-row"><span class="about-post-title">{{ post.title | escape }}</span><span class="external-icon" aria-hidden="true">{% include icon.html name='external' %}</span></span>{% if post.description and post.description != empty %}<span class="post-description">{{ post.description | escape }}</span>{% endif %}</span></a>{% endfor %}</div></section>
 {% endif %}
