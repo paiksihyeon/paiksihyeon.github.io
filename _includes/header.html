@@ -5,7 +5,7 @@
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
       {% assign navigation = 'About|/,Publications|/publications/,Projects|/projects/,Posts|/posts/,CV|/cv/' | split: ',' %}
       {% for item in navigation %}{% assign parts = item | split: '|' %}<a href="{{ parts[1] | relative_url }}" {% if page.url == parts[1] or page.url contains parts[1] and parts[1] != '/' %}aria-current="page"{% endif %}>{{ parts[0] }}</a>{% endfor %}
-      <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><span class="theme-icon theme-icon-sun">{% include icon.html name='sun' %}</span><span class="theme-icon theme-icon-moon">{% include icon.html name='moon' %}</span><span class="theme-label">Light Mode</span></button>
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode" aria-pressed="true"><span class="theme-icon theme-icon-sun">{% include icon.html name='sun' %}</span><span class="theme-icon theme-icon-moon">{% include icon.html name='moon' %}</span></button>
     </nav>
   </div>
 </header>

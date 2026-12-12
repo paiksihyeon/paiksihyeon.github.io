@@ -6,9 +6,10 @@
   if (!root.dataset.theme) root.dataset.theme = 'dark';
   function updateTheme() {
     const dark = root.dataset.theme === 'dark';
+    const actionLabel = `Switch to ${dark ? 'light' : 'dark'} mode`;
     themeButton.setAttribute('aria-pressed', String(dark));
-    themeButton.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} mode`);
-    themeButton.querySelector('.theme-label').textContent = dark ? 'Light Mode' : 'Dark Mode';
+    themeButton.setAttribute('aria-label', actionLabel);
+    themeButton.setAttribute('title', actionLabel);
   }
   themeButton?.addEventListener('click', () => {
     root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';

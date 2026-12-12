@@ -58,7 +58,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .site-nav a:hover, .site-nav a[aria-current], .theme-toggle:hover { color: var(--accent); text-decoration: none; }
 .site-nav a[aria-current] { font-weight: 700; }
 .site-nav a[aria-current]::after { background: var(--accent); }
-.theme-toggle { display: inline-flex; align-items: center; gap: 7px; margin-left: 4px; padding: 6px 0; border: 0; background: none; cursor: pointer; }
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 7px; margin-left: 4px; padding: 6px 0; border: 0; color: var(--muted); background: none; cursor: pointer; }
+.theme-toggle .icon { width: 20px; height: 20px; }
 .theme-icon { display: inline-flex; }
 :root[data-theme='dark'] .theme-icon-moon, :root[data-theme='light'] .theme-icon-sun { display: none; }
 .menu-toggle { display: none; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 1px solid var(--border); border-radius: 6px; color: var(--text); background: var(--card); cursor: pointer; }
@@ -356,7 +357,7 @@ main.container { min-height: calc(100vh - 160px); padding-top: 64px; padding-bot
   .site-nav.open { display: flex; }
   .site-nav a { padding: 11px 0; font-size: 14px; }
   .site-nav a::after { left: auto; width: 3px; height: 55%; top: 22%; }
-  .theme-toggle { margin: 10px 0 0; padding: 10px 0; font-size: 14px; text-align: left; }
+  .theme-toggle { width: 40px; height: 40px; margin: 10px 0 0; padding: 0; }
 }
 
 @media (max-width: 700px) {
