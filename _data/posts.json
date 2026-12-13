@@ -1,8 +1,24 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/17",
+    "title": "Learning Paradigms: 인공지능의 학습 방식",
+    "description": "This post introduces six major AI learning paradigms: supervised, unsupervised, semi-supervised, self-supervised, reinforcement, and weakly supervised learning, highlighting their differences in learning signals.",
+    "category": "Research Notes",
+    "published_at": "2026-12-13T05:15:19+09:00",
+    "url": "https://sihyeon912.tistory.com/17"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/3",
+    "title": "AnomalyDINO (WACV 2025)",
+    "description": "This post reviews AnomalyDINO (WACV 2025), a training-free few-shot anomaly detection method that combines DINOv2 patch representations with memory bank-based nearest-neighbor matching.",
+    "category": "Paper Review",
+    "published_at": "2026-12-13T04:20:52+09:00",
+    "url": "https://sihyeon912.tistory.com/3"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/2",
     "title": "PatchCore (CVPR 2022)",
-    "description": "This post reviews PatchCore (CVPR 2022), focusing on patch-level feature extraction, memory bank construction, coreset subsampling, and nearest-neighbor anomaly scoring for unsupervised industrial anomaly detection.",
+    "description": "This post reviews PatchCore (CVPR 2022), a memory bank-based industrial anomaly detection method that combines locally aware patch features, greedy coreset subsampling, and nearest-neighbor scoring.",
     "category": "Paper Review",
     "published_at": "2026-12-13T01:13:10+09:00",
     "url": "https://sihyeon912.tistory.com/2"
