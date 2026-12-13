@@ -1,8 +1,72 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/28",
+    "title": "AI 에이전트(AI Agent)란? 일반 챗봇보다 토큰 사용량이 많은 이유",
+    "description": "AI agents can consume substantially more tokens than conventional chat interactions because they repeatedly call language models, use external tools, and revisit accumulated context. This article explains the reasons behind this growth, what recent usage statistics actually show, and how token consumption can be reduced.",
+    "category": "AI Trends",
+    "published_at": "2026-12-14T01:11:33+09:00",
+    "url": "https://sihyeon912.tistory.com/28"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/27",
+    "title": "AI 주요 국제학회 소개 및 논문 투고 일정",
+    "description": "This article introduces ten major AI conferences in machine learning, computer vision, and natural language processing, along with their annual paper submission and resubmission cycles.",
+    "category": "AI Trends",
+    "published_at": "2026-12-14T00:06:38+09:00",
+    "url": "https://sihyeon912.tistory.com/27"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/16",
+    "title": "SimpleNet (CVPR 2023)",
+    "description": "This post reviews SimpleNet (CVPR 2023), an efficient industrial anomaly detection method that combines feature adaptation, Gaussian noise-based anomaly synthesis, and a lightweight discriminator.",
+    "category": "Paper Review",
+    "published_at": "2026-12-14T00:05:23+09:00",
+    "url": "https://sihyeon912.tistory.com/16"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/23",
+    "title": "Attention의 개념과 종류",
+    "description": "This post explains how Attention works and introduces Query, Key, Value, Self-Attention, Cross-Attention, and Multi-Head Attention through intuitive examples in Computer Vision and Natural Language Processing.",
+    "category": "Research Notes",
+    "published_at": "2026-12-13T23:12:27+09:00",
+    "url": "https://sihyeon912.tistory.com/23"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/6",
+    "title": "DINOSaur (ECCV 2026)",
+    "description": "This post reviews DINOSaur (ECCV 2026), a training-free continual anomaly detection method that combines frozen DINOv3 features, spatially indexed memory banks, and local nearest-neighbor scoring.",
+    "category": "Paper Review",
+    "published_at": "2026-12-13T20:28:25+09:00",
+    "url": "https://sihyeon912.tistory.com/6"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/5",
+    "title": "InReaCh (ICCV 2023)",
+    "description": "This post reviews InReaCh (ICCV 2023), an unsupervised anomaly detection method that builds a reliable nominal patch model through cross-image patch matching and channel filtering.",
+    "category": "Paper Review",
+    "published_at": "2026-12-13T20:28:17+09:00",
+    "url": "https://sihyeon912.tistory.com/5"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/4",
+    "title": "SoftPatch (NeurIPS 2022)",
+    "description": "This post reviews SoftPatch (NeurIPS 2022), a memory bank-based anomaly detection method that handles contaminated training data through patch-level noise filtering and outlier score-based re-weighting.",
+    "category": "Paper Review",
+    "published_at": "2026-12-13T20:28:06+09:00",
+    "url": "https://sihyeon912.tistory.com/4"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/18",
+    "title": "Zero-shot, Few-shot, Full-shot의 차이",
+    "description": "This post explains zero-shot, one-shot, few-shot, many-shot, and full-shot learning, focusing on how the number of target-task examples affects model adaptation and evaluation. It also clarifies how shot settings differ from learning paradigms such as supervised or self-supervised learning.",
+    "category": "Research Notes",
+    "published_at": "2026-12-13T20:00:32+09:00",
+    "url": "https://sihyeon912.tistory.com/18"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/17",
-    "title": "Learning Paradigms: 인공지능의 학습 방식",
-    "description": "This post introduces six major AI learning paradigms: supervised, unsupervised, semi-supervised, self-supervised, reinforcement, and weakly supervised learning, highlighting their differences in learning signals.",
+    "title": "AI 학습 방식의 종류와 차이",
+    "description": "This post explores six major AI learning paradigms: supervised, unsupervised, semi-supervised, self-supervised, reinforcement, and weakly supervised learning. It highlights how they differ in the information provided, the learning signals used, and what the model learns.",
     "category": "Research Notes",
     "published_at": "2026-12-13T05:15:19+09:00",
     "url": "https://sihyeon912.tistory.com/17"
