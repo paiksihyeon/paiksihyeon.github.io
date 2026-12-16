@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/7",
+    "title": "CIF (AAAI 2026)",
+    "description": "This post reviews CIF (AAAI 2026), a few-shot multimodal anomaly detection method that uses hypergraphs to capture shared structures, refine patch features, and guide memory bank search.",
+    "category": "Paper Review",
+    "published_at": "2026-12-17T00:05:58+09:00",
+    "url": "https://sihyeon912.tistory.com/7"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/22",
+    "title": "Vision 사전학습 모델의 종류와 특징",
+    "description": "This post introduces representative pre-trained vision models, including SimCLR, MoCo, MAE, DINO, DINOv2, DINOv3, CLIP, and SigLIP. It focuses on how different pre-training objectives influence visual feature representations and their applications in computer vision.",
+    "category": "Research Notes",
+    "published_at": "2026-12-16T00:34:01+09:00",
+    "url": "https://sihyeon912.tistory.com/22"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/21",
+    "title": "Vision Transformer Backbone의 종류와 특징",
+    "description": "This post introduces representative Vision Transformer backbones, including ViT, DeiT, Swin Transformer, PVT, BEiT, and EVA, focusing on their core mechanisms, architectural differences, and pre-training strategies.",
+    "category": "Research Notes",
+    "published_at": "2026-12-15T19:26:11+09:00",
+    "url": "https://sihyeon912.tistory.com/21"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/28",
     "title": "AI 에이전트(AI Agent)란? 일반 챗봇보다 토큰 사용량이 많은 이유",
     "description": "AI agents can consume substantially more tokens than conventional chat interactions because they repeatedly call language models, use external tools, and revisit accumulated context. This article explains the reasons behind this growth, what recent usage statistics actually show, and how token consumption can be reduced.",
