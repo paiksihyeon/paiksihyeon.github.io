@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/8",
+    "title": "PaDiM (ICPR Workshops 2020)",
+    "description": "This post reviews PaDiM (ICPR Workshops 2020), an industrial anomaly detection method that models location-specific patch embeddings with multivariate Gaussian distributions and Mahalanobis distance.",
+    "category": "Paper Review",
+    "published_at": "2026-12-18T00:05:38+09:00",
+    "url": "https://sihyeon912.tistory.com/8"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/9",
+    "title": "CFA (IEEE Access 2022)",
+    "description": "This post reviews CFA (IEEE Access 2022), an industrial anomaly localization method that learns target-specific patch representations through coupled hyperspheres and a compact memory bank.",
+    "category": "Paper Review",
+    "published_at": "2026-12-18T00:05:24+09:00",
+    "url": "https://sihyeon912.tistory.com/9"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/7",
     "title": "CIF (AAAI 2026)",
     "description": "This post reviews CIF (AAAI 2026), a few-shot multimodal anomaly detection method that uses hypergraphs to capture shared structures, refine patch features, and guide memory bank search.",
