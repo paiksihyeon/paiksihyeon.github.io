@@ -1,5 +1,13 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/12",
+    "title": "RAD (ICML 2026)",
+    "description": "This post reviews RAD (ICML 2026), a task-specific training-free anomaly detection method that combines DINOv3, multi-layer memory banks, and global and spatially condition",
+    "category": "Paper Review",
+    "published_at": "2026-12-19T00:05:13+09:00",
+    "url": "https://sihyeon912.tistory.com/12"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/8",
     "title": "PaDiM (ICPR Workshops 2020)",
     "description": "This post reviews PaDiM (ICPR Workshops 2020), an industrial anomaly detection method that models location-specific patch embeddings with multivariate Gaussian distributions and Mahalanobis distance.",
