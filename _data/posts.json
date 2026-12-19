@@ -1,5 +1,13 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/13",
+    "title": "SubspaceAD (CVPR 2026)",
+    "description": "This post reviews SubspaceAD (CVPR 2026), a training-free few-shot anomaly detection method that models normal DINOv2 patch features with PCA and detects defects using subspace reconstruction errors.",
+    "category": "Paper Review",
+    "published_at": "2026-12-20T00:05:53+09:00",
+    "url": "https://sihyeon912.tistory.com/13"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/12",
     "title": "RAD (ICML 2026)",
     "description": "This post reviews RAD (ICML 2026), a task-specific training-free anomaly detection method that combines DINOv3, multi-layer memory banks, and global and spatially condition",
