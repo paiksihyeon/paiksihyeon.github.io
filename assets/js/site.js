@@ -99,14 +99,80 @@
   setupSectionToc({ selector: '[data-cv-section]', desktopId: 'cv-toc-desktop', mobileId: 'cv-toc-mobile', mobileDetails: '.cv-mobile-toc', prefix: 'cv' });
   setupSectionToc({ selector: '[data-project-section], .project-prose > h2', desktopId: 'project-toc-desktop', mobileId: 'project-toc-mobile', mobileDetails: '.project-mobile-toc', prefix: 'project' });
 
-  const filters = document.querySelectorAll('[data-post-filter]');
-  const posts = document.querySelectorAll('[data-post-category]');
-  filters.forEach(button => button.addEventListener('click', () => {
-    const category = button.dataset.postFilter;
-    filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    posts.forEach(post => { post.hidden = category !== 'All' && post.dataset.postCategory !== category; });
-    document.querySelectorAll('[data-post-year]').forEach(year => {
-      year.hidden = !Array.from(year.nextElementSibling?.querySelectorAll('[data-post-category]') || []).some(post => !post.hidden);
+  const filters = Array.from(document.querySelectorAll('[data-post-filter]'));
+  const posts = Array.from(document.querySelectorAll('#posts-list [data-post-category]'));
+  const pagination = document.querySelector('.post-pagination');
+  if (filters.length && posts.length && pagination) {
+    const pageSize = 10;
+    const years = Array.from(document.querySelectorAll('#posts-list [data-post-year]'));
+    const numberList = pagination.querySelector('.post-page-numbers');
+    const previous = pagination.querySelector('[data-page-direction="previous"]');
+    const next = pagination.querySelector('[data-page-direction="next"]');
+    const status = document.querySelector('.post-page-status');
+    let category = 'All';
+    let currentPage = 1;
+
+    function render(focusTarget) {
+      const matching = posts.filter(post => category === 'All' || post.dataset.postCategory === category);
+      const pageCount = Math.ceil(matching.length / pageSize);
+      const visible = new Set(matching.slice((currentPage - 1) * pageSize, currentPage * pageSize));
+      posts.forEach(post => { post.hidden = !visible.has(post); });
+      years.forEach(year => {
+        const hasPosts = Array.from(year.nextElementSibling.querySelectorAll('[data-post-category]')).some(post => !post.hidden);
+        year.hidden = !hasPosts;
+        year.nextElementSibling.hidden = !hasPosts;
+      });
+
+      pagination.hidden = pageCount <= 1;
+      previous.disabled = currentPage === 1;
+      next.disabled = currentPage === pageCount;
+      numberList.replaceChildren();
+      if (pageCount > 1) {
+        const pages = new Set([1, pageCount, currentPage - 1, currentPage, currentPage + 1]);
+        let last = 0;
+        for (const page of Array.from(pages).filter(page => page >= 1 && page <= pageCount).sort((a, b) => a - b)) {
+          if (page - last > 1) {
+            const ellipsis = document.createElement('span');
+            ellipsis.className = 'post-page-ellipsis';
+            ellipsis.textContent = '…';
+            ellipsis.setAttribute('aria-hidden', 'true');
+            numberList.append(ellipsis);
+          }
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.dataset.page = String(page);
+          button.textContent = String(page);
+          button.setAttribute('aria-label', `Page ${page}`);
+          if (page === currentPage) button.setAttribute('aria-current', 'page');
+          numberList.append(button);
+          last = page;
+        }
+      }
+      status.textContent = matching.length ? `Page ${currentPage} of ${pageCount}, showing ${visible.size} posts.` : 'No posts in this category.';
+      if (focusTarget) {
+        const target = focusTarget === 'page' ? numberList.querySelector(`[data-page="${currentPage}"]`) : pagination.querySelector(`[data-page-direction="${focusTarget}"]`);
+        target?.focus({ preventScroll: true });
+      }
+    }
+
+    filters.forEach(button => button.addEventListener('click', () => {
+      category = button.dataset.postFilter;
+      currentPage = 1;
+      filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      render();
+    }));
+    pagination.addEventListener('click', event => {
+      const button = event.target.closest('button');
+      if (!button || button.disabled) return;
+      const pageCount = Math.ceil(posts.filter(post => category === 'All' || post.dataset.postCategory === category).length / pageSize);
+      const direction = button.dataset.pageDirection;
+      const page = direction === 'previous' ? currentPage - 1 : direction === 'next' ? currentPage + 1 : Number(button.dataset.page);
+      if (page < 1 || page > pageCount || page === currentPage) return;
+      currentPage = page;
+      render(direction || 'page');
+      const motion = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+      document.getElementById('posts-list').scrollIntoView({ behavior: motion, block: 'start' });
     });
-  }));
+    render();
+  }
 })();
