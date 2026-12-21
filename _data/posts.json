@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/11",
+    "title": "UniFormaly (Pattern Recognition 2026)",
+    "description": "This post reviews UniFormaly (Pattern Recognition 2026), a unified visual anomaly detection framework using self-supervised ViTs, attention-based background masking, and top-k patch feature matching.",
+    "category": "Paper Review",
+    "published_at": "2026-12-22T00:05:44+09:00",
+    "url": "https://sihyeon912.tistory.com/11"
+  },
+  {
+    "id": "https://sihyeon912.tistory.com/19",
+    "title": "CNN Backbone의 종류와 특징",
+    "description": "This post introduces representative CNN backbones, including AlexNet, VGG, Inception, ResNet, WideResNet, DenseNet, MobileNet, EfficientNet, and ConvNeXt. It compares their architectural designs, feature extraction mechanisms, and applications in computer vision.",
+    "category": "Research Notes",
+    "published_at": "2026-12-21T21:57:31+09:00",
+    "url": "https://sihyeon912.tistory.com/19"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/13",
     "title": "SubspaceAD (CVPR 2026)",
     "description": "This post reviews SubspaceAD (CVPR 2026), a training-free few-shot anomaly detection method that models normal DINOv2 patch features with PCA and detects defects using subspace reconstruction errors.",
