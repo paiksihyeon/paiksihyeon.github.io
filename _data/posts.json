@@ -1,5 +1,13 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/14",
+    "title": "TailedCore (CVPR 2025)",
+    "description": "This post reviews TailedCore (CVPR 2025), a memory-based anomaly detection method that combines noise filtering and few-shot class sampling to handle imbalanced and contaminated training datasets.",
+    "category": "Paper Review",
+    "published_at": "2026-12-23T00:05:10+09:00",
+    "url": "https://sihyeon912.tistory.com/14"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/11",
     "title": "UniFormaly (Pattern Recognition 2026)",
     "description": "This post reviews UniFormaly (Pattern Recognition 2026), a unified visual anomaly detection framework using self-supervised ViTs, attention-based background masking, and top-k patch feature matching.",
