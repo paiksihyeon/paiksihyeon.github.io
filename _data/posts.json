@@ -1,5 +1,13 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/15",
+    "title": "EfficientAD (WACV 2024)",
+    "description": "This post reviews EfficientAD (WACV 2024), a fast industrial anomaly detection method combining a lightweight student–teacher network, hard feature mining, and global feature reconstruction.",
+    "category": "Paper Review",
+    "published_at": "2026-12-24T00:05:33+09:00",
+    "url": "https://sihyeon912.tistory.com/15"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/14",
     "title": "TailedCore (CVPR 2025)",
     "description": "This post reviews TailedCore (CVPR 2025), a memory-based anomaly detection method that combines noise filtering and few-shot class sampling to handle imbalanced and contaminated training datasets.",
