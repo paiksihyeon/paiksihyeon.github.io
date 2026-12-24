@@ -1,5 +1,13 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/10",
+    "title": "Dinomaly (CVPR 2025)",
+    "description": "This post reviews Dinomaly (CVPR 2025), a unified multi-class anomaly detection framework that combines DINOv2 features, dropout, linear attention, and loose feature reconstruction.",
+    "category": "Paper Review",
+    "published_at": "2026-12-25T00:05:02+09:00",
+    "url": "https://sihyeon912.tistory.com/10"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/15",
     "title": "EfficientAD (WACV 2024)",
     "description": "This post reviews EfficientAD (WACV 2024), a fast industrial anomaly detection method combining a lightweight student–teacher network, hard feature mining, and global feature reconstruction.",
