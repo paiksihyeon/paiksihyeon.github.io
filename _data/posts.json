@@ -1,5 +1,13 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/26",
+    "title": "Convolution(합성곱)의 개념과 동작 원리",
+    "description": "This post introduces Convolution, including Kernels, Filters, Stride, Padding, Feature Maps, and Pooling. It explains how convolution extracts local patterns through intuitive examples in Computer Vision and Natural Language Processing.",
+    "category": "Research Notes",
+    "published_at": "2026-12-26T00:08:39+09:00",
+    "url": "https://sihyeon912.tistory.com/26"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/10",
     "title": "Dinomaly (CVPR 2025)",
     "description": "This post reviews Dinomaly (CVPR 2025), a unified multi-class anomaly detection framework that combines DINOv2 features, dropout, linear attention, and loose feature reconstruction.",
