@@ -1,5 +1,13 @@
 [
   {
+    "id": "https://sihyeon912.tistory.com/24",
+    "title": "Transformer의 구조와 동작 원리",
+    "description": "This post explains the architecture and working principles of the Transformer, including Attention, Feed Forward Networks, Positional Encoding, and Encoder-Decoder structures, with intuitive examples in Computer Vision and Natural Language Processing.",
+    "category": "Research Notes",
+    "published_at": "2026-12-27T00:05:36+09:00",
+    "url": "https://sihyeon912.tistory.com/24"
+  },
+  {
     "id": "https://sihyeon912.tistory.com/26",
     "title": "Convolution(합성곱)의 개념과 동작 원리",
     "description": "This post introduces Convolution, including Kernels, Filters, Stride, Padding, Feature Maps, and Pooling. It explains how convolution extracts local patterns through intuitive examples in Computer Vision and Natural Language Processing.",
